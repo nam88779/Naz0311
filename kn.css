@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    font-family: "Be Vietnam Pro", system-ui, sans-serif;
+    background: linear-gradient(to bottom, #f4f6f8, #ffffff);
+    padding: 60px 20px;
+    color: #333;
+}
+
+
+    .container {
+        max-width: 800px;
+        margin: auto;
+        background: white;
+        padding: 50px;
+        border-radius: 22px;
+        box-shadow: 0 8px 22px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+h1 {
+    font-family: "Dancing Script", cursive;
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    margin-bottom: 18px;
+}
+
+
+
+
+    .avatar {
+        margin: 30px 0;
+    }
+
+    .avatar img {
+        width: 660px;
+        border-radius: 26px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        transition: transform 0.3s;
+        cursor: pointer;
+    }
+
+    .avatar img:hover {
+        transform: scale(1.05);
+    }
+
+   p {
+    font-size: 19px;
+    line-height: 1.9;
+    font-weight: 400;
+    margin-top: 25px;
+}
+
+
+    .back {
+        display: inline-block;
+        margin-top: 40px;
+        text-decoration: none;
+        color: #3498db;
+        font-weight: bold;
+        font-size: 18px;
+    }
+    .video-box {
+    margin-top: 50px;
+}
+
+.video-box video {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    }
+
+/* --- FIX LỖI LỆCH KHUNG CHO TRANG CHI TIẾT --- */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 15px 5px; /* Giảm khoảng cách lề ngoài cùng */
+        display: flex;
+        justify-content: center; /* Đảm bảo cả khối container nằm giữa body */
+    }
+
+    .container {
+        width: 95%; /* Chiếm gần hết bề ngang điện thoại */
+        max-width: none;
+        margin: 0 auto; /* Căn giữa container tuyệt đối */
+        padding: 20px 15px; /* Giảm padding để nội dung có chỗ thở */
+        box-sizing: border-box; /* Đảm bảo padding không làm phình khung */
+    }
+
+    h1 {
+        font-size: 28px; /* Cỡ chữ vừa vặn, không bị nhảy dòng quá nhiều */
+        line-height: 1.3;
+        word-wrap: break-word; /* Tránh việc tiêu đề quá dài làm đẩy khung */
+    }
+
+    .avatar {
+        width: 100%;
+        margin: 15px 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    .avatar img {
+        width: 100% !important; /* Ảnh luôn vừa khít khung */
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.6;
+        text-align: left; /* Để lề trái cho dễ đọc trên mobile */
+        margin-top: 15px;
+        word-wrap: break-word;
+    }
+}

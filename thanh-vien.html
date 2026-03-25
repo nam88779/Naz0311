@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thành viên lớp</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="thanh-vien.css">
+
+</head>
+
+<body>
+    <div class="menu">
+    <a href="naz.html">Trang chủ</a>
+    
+    <a href="ky-niem.html">Kỷ niệm</a>
+    
+    <a href="thanh-vien.html">Thành viên lớp</a>
+    
+    </div>
+<div class="container">
+<h1>Lớp 12A6</h1>
+<div class="subtitle">
+    Mỗi gương mặt – một mảnh ghép của thanh xuân
+</div>
+<h2 class="section-title">Giáo viên chủ nhiệm</h2>
+
+<div class="teachers">
+    <div class="member teacher">
+        <div class="card-inner">
+            <img src="assets/img/cochien.jpg" alt="">
+            <div class="name">Trần Thị Chiên</div>
+            <div class="note">Giáo viên chủ nhiệm</div>
+        </div>
+    </div>
+
+    <div class="member teacher">
+        <div class="card-inner">
+            <img src="assets/img/cohuyen.jpg" alt="">
+            <div class="name">Lê Thị Huyền</div>
+            <div class="note">Giáo viên chủ nhiệm(cũ)</div>
+        </div>
+    </div>
+</div>
+<h2 class="section-title2">Thành viên lớp</h2>
+<div class="members">
+<script>
+const members = [
+    {name: "Hồ Chí Dũng", role: "Học sinh", img: "cdung.jpg"},
+    {name: "Lê Tấn Dũng", role: "Học sinh", img: "tdung.jpg"},
+    {name: "Hồ Cẩm Duyên", role: "Tổ trưởng tổ 3", img: "cduyen.jpg"},
+    {name: "Nguyễn Thùy Duyên", role: "Học sinh", img: "tduyen.jpg"},
+    {name: "Phan Trường Giang", role: "Học sinh", img: "giang.jpg"},
+    {name: "Nguyễn Thị Bích Hà", role: "Học sinh", img: "ha.jpg"},
+    {name: "Nguyễn Quang Hào", role: "Học sinh", img: "hao.jpg"},
+    {name: "Nguyễn Ngọc Gia Hân", role: "Thủ quỹ", img: "han.jpg"},
+    {name: "Nguyễn Thị Hoa", role: "Học sinh", img: "hoa.jpg"},
+    {name: "Cao Mai Hoàng", role: "Học sinh", img: "hoang.jpg"},
+    {name: "Phạm Thị Ngọc Huyền", role: "Tổ trưởng tổ 4", img: "huyen.jpg"},
+    {name: "Trần Trọng Khanh", role: "Học sinh", img: "khanh.png"},
+    {name: "Nguyễn Hà Phương Linh", role: "Học sinh", img: "linh.jpg"},
+    {name: "Phạm Quỳnh Lưu", role: "Bí thư", img: "luu.jpg"},
+    {name: "Nguyễn Phương Nam", role: "Học sinh", img: "nam.png"},
+    {name: "Châu Hồng Kim Ngân", role: "Học sinh", img: "kngan.jpg"},
+    {name: "Lê Nguyễn Bảo Ngân", role: "Lớp trưởng", img: "bngan.jpg"},
+    {name: "Trần Đại Nghĩa", role: "Phó bí thư", img: "nghia.jpg"},
+    {name: "Phạm Vũ Bảo Ngọc", role: "Học sinh", img: "bngoc.jpg"},
+    {name: "Trần Bảo Ngọc", role: "Học sinh", img: "tngoc.jpg"},
+    {name: "Trần Diệu Ngọc", role: "Học sinh", img: "dngoc.jpg"},
+    {name: "Lương Minh Nhật", role: "Học sinh", img: "mnhat.jpg"},
+    {name: "Phạm Trương Nhật", role: "Học sinh", img: "tnhat.jpg"},
+    {name: "Phan Ngọc Bảo Nhi", role: "Tổ trưởng tổ 1", img: "nhi.jpg"},
+    {name: "Hà Gia Như", role: "Lớp phó học tập", img: "nhu.jpg"},
+    {name: "Trần Đặng Anh Quân", role: "Học sinh", img: "quan.jpg"},
+    {name: "Võ Xuân Quí", role: "Học sinh", img: "qui.jpg"},
+    {name: "Đặng Nguyễn Mỹ Quyên", role: "Học sinh", img: "quyen.jpg"},
+    {name: "Phạm Chu Như Quỳnh", role: "Tổ trưởng tổ 2", img: "quynh.jpg"},
+    {name: "Đoàn Thế Tấn", role: "Học sinh", img: "tan.png"},
+    {name: "Bùi Hồng Thắm", role: "Cờ đỏ", img: "btham.jpg"},
+    {name: "Trần Thị Hồng Thắm", role: "Học sinh", img: "ttham.jpg"},
+    {name: "Trần Thị Kim Thoa", role: "Cờ đỏ", img: "thoa.jpg"},
+    {name: "Bùi Nguyễn Anh Thư", role: "Học sinh", img: "bthu.jpg"},
+    {name: "Cao Thị Anh Thư", role: "Học sinh", img: "cthu.jpg"},
+    {name: "Nguyễn Tuyết Bảo Thy", role: "Học sinh", img: "thy.jpg"},
+    {name: "Phan Hữu Toàn", role: "Thanh niên xung kích", img: "toan.jpg"},
+    {name: "Nguyễn Thị Huyền Trang", role: "Học sinh", img: "trang.jpg"},
+    {name: "Nguyễn Trần Bảo Trâm", role: "Học sinh", img: "btram.jpg"},
+    {name: "Trần Thị Út Trâm", role: "Học sinh", img: "utram.jpg"},
+    {name: "Trương Quỳnh Trân", role: "Học sinh", img: "tran.jpg"},
+    {name: "Nguyễn Ngọc Yến", role: "Học sinh", img: "yen.jpg"},
+];
+
+members.forEach((m, index) => {
+
+    if (index === 14) {
+        document.write(`
+        <div class="member" onclick="checkSecret()">
+            <img src="assets/img/${m.img}" alt="">
+            <div class="name">${m.name}</div>
+            <div class="note">${m.role}</div>
+        </div>
+        `);
+    } 
+    else {
+        document.write(`
+        <div class="member">
+            <img src="assets/img/${m.img}" alt="">
+            <div class="name">${m.name}</div>
+            <div class="note">${m.role}</div>
+        </div>
+        `);
+    }
+
+});
+// 🔥 Hàm kiểm tra
+function checkSecret() {
+    let answer = prompt("Bị phát hiện rồi 😂, nhập pass để xem tiếp hihi!");
+    
+    if (answer === "55515") {
+        alert("Chuẩn rồi 😎");
+        window.location = "tv1.html";
+    } else {
+        alert("Sai rồi 😢 thử lại đi!");
+    }
+}
+</script>
+</div>
+</body>
+</html>
